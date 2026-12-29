@@ -15,7 +15,7 @@ export const profile = {
   linkedin: "https://linkedin.com/in/atharva-prabhu21/",
   github: "https://github.com/APrabhu21",
   resume: "/resume.pdf",
-  siteUrl: "https://atharvaprabhu.vercel.app",
+  siteUrl: "https://atharvaprabhu.is-a.dev",
 };
 
 export const stats = [
